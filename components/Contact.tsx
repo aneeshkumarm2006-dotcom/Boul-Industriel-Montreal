@@ -67,6 +67,7 @@ export default function Contact({
             phone={contact.phone}
             phoneDisplay={contact.phoneDisplay}
             lang={lang}
+            privacyLabel={t.privacy.link}
           />
         </div>
       </div>

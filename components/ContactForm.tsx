@@ -24,6 +24,7 @@ export default function ContactForm({
   phone,
   phoneDisplay,
   lang,
+  privacyLabel,
 }: {
   s: Strings;
   units: { id: string; label: string }[];
@@ -32,6 +33,7 @@ export default function ContactForm({
   phone: string;
   phoneDisplay: string;
   lang: string;
+  privacyLabel: string;
 }) {
   const [unit, setUnit] = useState("");
   const [intent, setIntent] = useState<Intent>("prices");
@@ -248,7 +250,12 @@ export default function ContactForm({
         </label>
       </div>
       <div className="flex flex-col gap-4 sm:col-span-2 sm:flex-row sm:items-center sm:justify-between">
-        <p className="max-w-sm text-xs leading-relaxed text-steel">{s.consent}</p>
+        <p className="max-w-sm text-xs leading-relaxed text-steel">
+          {s.consent}{" "}
+          <a href={`/${lang}/privacy/`} className="underline underline-offset-2 hover:text-ink">
+            {privacyLabel}
+          </a>
+        </p>
         <button type="submit" disabled={status === "sending"} className="btn btn-primary w-full disabled:opacity-60 sm:w-auto">
           {status === "sending" ? s.sending : s.submit}
         </button>

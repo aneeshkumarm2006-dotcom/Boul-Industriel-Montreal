@@ -24,7 +24,8 @@ export type SectionId =
   | "photos"
   | "location"
   | "contact"
-  | "footer";
+  | "footer"
+  | "privacy";
 
 export interface Section {
   id: SectionId;
@@ -43,6 +44,7 @@ export const SECTIONS: Section[] = [
   { id: "location", label: { fr: "Emplacement", en: "Location" }, anchor: "#location" },
   { id: "contact", label: { fr: "Contact et formulaire", en: "Contact & form" }, anchor: "#contact" },
   { id: "footer", label: { fr: "Pied de page", en: "Footer" }, anchor: "" },
+  { id: "privacy", label: { fr: "Politique de confidentialité", en: "Privacy policy" }, anchor: "privacy/" },
 ];
 
 // ---------- Texts ----------
@@ -94,6 +96,7 @@ const SECTION_OF: Record<string, SectionId> = {
   location: "location",
   contact: "contact",
   footer: "footer",
+  privacy: "privacy",
 };
 
 const EYEBROW: Meta["label"] = ["Petite ligne au-dessus du titre", "Small line above the heading"];
@@ -135,7 +138,10 @@ const META: Partial<Record<TextPath, Meta>> = {
   "hero.platesLabel": { label: ["Bandeau des unités : titre", "Unit strip: title"] },
   "hero.platesHint": { label: ["Bandeau des unités : indication", "Unit strip: hint"] },
   "hero.areaOnRequest": { label: ["Bandeau : superficie non confirmée", "Strip: unconfirmed area"] },
-  "hero.price": { label: ["Carte des prix : texte", "Price card: text"] },
+  "hero.price": {
+    label: ["Carte des prix : texte", "Price card: text"],
+    hint: ["Pour afficher un prix de départ, écrivez par exemple « À partir de 199 000 $ ».", "To show a starting price, write for example “From $199,000”."],
+  },
   "hero.priceCta": { label: ["Carte des prix : bouton", "Price card: button"] },
   "hero.photoAlt": { label: ["Photo aérienne : description (alt)", "Aerial photo: description (alt)"], multiline: true, advanced: true },
   "hero.plateAria": { label: ["Unité du bandeau (lecteurs d'écran)", "Strip unit (screen readers)"], advanced: true },
@@ -227,6 +233,7 @@ const META: Partial<Record<TextPath, Meta>> = {
   "location.loadMap": { label: ["Bouton « afficher la carte »", "“Show map” button"] },
   "location.openMaps": { label: ["Bouton Google Maps", "Google Maps button"] },
   "location.mapTitle": { label: ["Carte (lecteurs d'écran)", "Map (screen readers)"], advanced: true },
+  "location.mapAlt": { label: ["Photo sous la carte : description (alt)", "Photo under the map: description (alt)"], advanced: true },
 
   "contact.eyebrow": { label: EYEBROW },
   "contact.title": { label: TITLE },
@@ -258,6 +265,18 @@ const META: Partial<Record<TextPath, Meta>> = {
 
   "footer.disclaimer": { label: ["Avis (superficies, disponibilités)", "Notice (areas, availability)"], multiline: true },
   "footer.rights": { label: ["Droits réservés", "Rights reserved"] },
+
+  "privacy.link": { label: ["Lien vers la politique (pied de page et formulaire)", "Policy link (footer and form)"] },
+  "privacy.title": { label: ["Titre de la page", "Page heading"] },
+  "privacy.updated": { label: ["Date de mise à jour", "Last-updated line"] },
+  "privacy.intro": { label: LEAD, multiline: true },
+  "privacy.contactTitle": { label: ["Responsable : titre", "Person in charge: heading"] },
+  "privacy.contactBody": {
+    label: ["Responsable : texte", "Person in charge: text"],
+    multiline: true,
+    hint: ["Le courriel et le téléphone de l'onglet Contact s'affichent en dessous.", "The email and phone from the Contact tab show below it."],
+  },
+  "privacy.back": { label: ["Lien de retour à l'accueil", "Back-to-home link"] },
 };
 
 /** What each {token} is replaced with on the site. */
@@ -375,6 +394,15 @@ export const LISTS: ListDef[] = [
     min: 1,
     max: 6,
     body: "none",
+  },
+  {
+    key: "l:privacy.sections",
+    section: "privacy",
+    label: { fr: "Sections de la politique", en: "Policy sections" },
+    after: "privacy.intro",
+    min: 1,
+    max: 15,
+    body: "required",
   },
 ];
 export const LIST_BY_KEY = new Map(LISTS.map((l) => [l.key, l]));

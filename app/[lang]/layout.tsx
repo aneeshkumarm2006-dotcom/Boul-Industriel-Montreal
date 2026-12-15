@@ -8,8 +8,8 @@ import { isLocale, locales } from "@/lib/i18n";
 import { fontVariables } from "@/lib/fonts";
 import "../globals.css";
 
-// Production origin, used for canonical URLs and the social preview image
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.example.com";
+// Production origin, used for canonical URLs and the social preview image (www: the apex redirects to it)
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.condoindustrielmontreal.com";
 
 // fr and en are prerendered. Other segments render on demand and hit notFound() below; `dynamicParams = false`
 // is left off because on-demand revalidation can turn such routes into 404s (Next.js issue #58137).

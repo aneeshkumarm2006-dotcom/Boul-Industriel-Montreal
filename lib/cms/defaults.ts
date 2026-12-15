@@ -44,6 +44,7 @@ function buildDefaults(): Values {
   for (const f of TEXT_FIELDS) v[f.key] = { ...f.defaults };
 
   v["l:why.items"] = pairItems(fr.why.items, en.why.items);
+  v["l:privacy.sections"] = pairItems(fr.privacy.sections, en.privacy.sections);
   v["l:why.points"] = fr.why.investor.points.map((p, i) => ({ title: { fr: p, en: en.why.investor.points[i] ?? p } }));
   for (const l of LISTS) if (!(l.key in v)) throw new Error(`No default for ${l.key}`);
 

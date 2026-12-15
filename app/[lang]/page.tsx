@@ -89,7 +89,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
         <Location t={t} driveTimes={site.driveTimes} />
         <Contact t={t} lang={lang} forSale={site.forSale} contact={site.contact} />
       </main>
-      <Footer t={t} />
+      <Footer t={t} lang={lang} />
       <MobileBar t={t} phone={site.contact.phone} />
       {site.preview && <PreviewBanner lang={lang} />}
       {/* The copy is client-editable now: escape "<" so a title can never close the script tag */}

@@ -47,7 +47,7 @@ export default function Location({ t, driveTimes }: { t: Dictionary; driveTimes:
             openLabel={l.openMaps}
             address={l.address}
           >
-            <Picture image={builtinImage(project.images.map)} alt="" sizes="(min-width: 1024px) 58vw, 100vw" className="h-full w-full object-cover" />
+            <Picture image={builtinImage(project.images.map)} alt={l.mapAlt} sizes="(min-width: 1024px) 58vw, 100vw" className="h-full w-full object-cover" />
           </MapFacade>
         </div>
       </div>

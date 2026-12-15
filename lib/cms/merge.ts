@@ -343,6 +343,7 @@ export function toSiteContent(values: Values): SiteContent {
 
   const why = values["l:why.items"] as ListItem[];
   const points = values["l:why.points"] as ListItem[];
+  const privacy = values["l:privacy.sections"] as ListItem[];
   const driveTimes = values["p:driveTimes"] as DriveTimeValue[];
   const gallery = values["m:gallery"] as Photo[];
   const interior = values["m:interior"] as Photo[];
@@ -351,6 +352,7 @@ export function toSiteContent(values: Values): SiteContent {
     const t = dict[lang];
     t.why.items = why.map((it) => ({ title: it.title[lang], body: it.body?.[lang] ?? "" }));
     t.why.investor.points = points.map((it) => it.title[lang]);
+    t.privacy.sections = privacy.map((it) => ({ title: it.title[lang], body: it.body?.[lang] ?? "" }));
     t.location.places = Object.fromEntries(driveTimes.map((d) => [d.key, d.name[lang]]));
     t.gallery.alts = Object.fromEntries([...gallery, ...interior].map((p) => [p.key, p.alt[lang]]));
   }

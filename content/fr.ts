@@ -1,9 +1,9 @@
 const fr = {
   locale: "fr-CA",
   meta: {
-    title: "Condos industriels à vendre dans l'est de Montréal | 12650–12702, boul. Industriel",
+    title: "Condo industriel à vendre à Montréal | Entrepôt et garage",
     description:
-      "Unités industrielles de {min} à {max} pi² à vendre au 12650–12702, boulevard Industriel, à Pointe-aux-Trembles, dans l'est de Montréal. Porte de garage, salle de bain et stationnement sur place. À {a40} minutes de l'autoroute 40.",
+      "Condos industriels à vendre dans l'est de Montréal : unités de 1 000 à 1 800 pi² avec porte de garage, pour un entrepôt, un atelier ou un garage commercial.",
   },
   nav: {
     skip: "Aller au contenu",
@@ -165,6 +165,7 @@ const fr = {
     loadMap: "Afficher la carte",
     openMaps: "Ouvrir dans Google Maps",
     mapTitle: "Carte : 12650, boulevard Industriel, Montréal",
+    mapAlt: "Vue du dessus du bâtiment industriel et de ses stationnements, boulevard Industriel",
   },
   contact: {
     eyebrow: "Contact",
@@ -205,6 +206,42 @@ const fr = {
       "Superficies, plans et disponibilités sont fournis à titre indicatif et peuvent changer sans préavis. Ce site ne constitue pas une offre de vente.",
     rights: "Tous droits réservés.",
     credit: "Site par Davnoot",
+  },
+  privacy: {
+    link: "Politique de confidentialité",
+    title: "Politique de confidentialité",
+    updated: "Dernière mise à jour : 15 décembre 2026",
+    intro:
+      "Cette politique explique quels renseignements personnels nous recueillons sur ce site, pourquoi nous les recueillons et comment nous les protégeons, conformément à la Loi sur la protection des renseignements personnels dans le secteur privé du Québec.",
+    sections: [
+      {
+        title: "Renseignements que nous recueillons",
+        body: "Lorsque vous remplissez le formulaire de contact, nous recueillons votre nom, le nom de votre entreprise (facultatif), votre courriel, votre numéro de téléphone, l'unité qui vous intéresse, le type de demande et votre message. Lors de votre visite, des témoins (cookies) recueillent aussi des données de navigation, comme les pages vues et le type d'appareil.",
+      },
+      {
+        title: "Pourquoi nous les utilisons",
+        body: "Vos coordonnées servent uniquement à répondre à votre demande : vous envoyer les prix et les détails des unités, planifier une visite ou répondre à vos questions. Les données de navigation nous servent à mesurer la fréquentation du site et l'efficacité de nos publicités. Nous ne vendons jamais vos renseignements.",
+      },
+      {
+        title: "Qui y a accès",
+        body: "Seule l'équipe des ventes et de gestion de l'immeuble a accès à vos demandes. Nos fournisseurs techniques (hébergement du site, envoi des courriels et outils de mesure d'audience de Google) traitent certaines données pour notre compte et peuvent les conserver à l'extérieur du Québec, avec des mesures de protection adéquates.",
+      },
+      {
+        title: "Témoins (cookies)",
+        body: "Le site utilise Google Tag Manager et des outils de mesure d'audience qui déposent des témoins dans votre navigateur. Vous pouvez les refuser ou les supprimer en tout temps dans les réglages de votre navigateur : le site continuera de fonctionner.",
+      },
+      {
+        title: "Conservation",
+        body: "Nous conservons vos renseignements le temps nécessaire pour traiter votre demande et assurer le suivi de la vente des unités, puis nous les détruisons de façon sécuritaire.",
+      },
+      {
+        title: "Vos droits",
+        body: "Vous pouvez demander à consulter vos renseignements personnels, à les faire corriger ou à les faire supprimer, et retirer votre consentement en tout temps. Écrivez-nous à l'adresse ci-dessous : nous répondons dans un délai de 30 jours.",
+      },
+    ],
+    contactTitle: "Responsable de la protection des renseignements personnels",
+    contactBody: "Pour toute question sur cette politique ou pour exercer vos droits, communiquez avec nous :",
+    back: "Retour à l'accueil",
   },
   mobileBar: { call: "Appeler", cta: "Recevoir les prix" },
   units: { sqft: "pi²", ft: "pi" },

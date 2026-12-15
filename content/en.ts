@@ -3,9 +3,9 @@ import type { Dictionary } from "./fr";
 const en: Dictionary = {
   locale: "en-CA",
   meta: {
-    title: "Industrial Condos for Sale in Montréal's East End | 12650–12702 Boul. Industriel",
+    title: "Industrial condo for sale in Montreal | Warehouse and garage",
     description:
-      "Industrial units from {min} to {max} sq. ft. for sale at 12650–12702 Boulevard Industriel, Pointe-aux-Trembles, in Montréal's east end. Garage door, washroom and on-site parking. {a40} minutes from Highway 40.",
+      "Industrial condos for sale in east Montreal: units of 1,000 to 1,800 sq ft with a garage door, for a warehouse, workshop or commercial garage.",
   },
   nav: {
     skip: "Skip to content",
@@ -166,6 +166,7 @@ const en: Dictionary = {
     loadMap: "Show the map",
     openMaps: "Open in Google Maps",
     mapTitle: "Map: 12650 Boulevard Industriel, Montréal",
+    mapAlt: "Top-down view of the industrial building and its parking lots on Industriel Blvd",
   },
   contact: {
     eyebrow: "Contact",
@@ -206,6 +207,42 @@ const en: Dictionary = {
       "Areas, plans and availability are provided for information only and may change without notice. This site does not constitute an offer to sell.",
     rights: "All rights reserved.",
     credit: "Site by Davnoot",
+  },
+  privacy: {
+    link: "Privacy policy",
+    title: "Privacy policy",
+    updated: "Last updated: December 15, 2026",
+    intro:
+      "This policy explains what personal information we collect on this site, why we collect it and how we protect it, in line with Quebec's Act respecting the protection of personal information in the private sector.",
+    sections: [
+      {
+        title: "Information we collect",
+        body: "When you fill in the contact form, we collect your name, your company name (optional), your email, your phone number, the unit you're interested in, the type of request and your message. When you visit, cookies also collect browsing data, such as the pages viewed and the type of device.",
+      },
+      {
+        title: "Why we use it",
+        body: "Your contact details are used only to answer your request: to send you prices and unit details, book a visit or answer your questions. Browsing data helps us measure site traffic and how well our ads work. We never sell your information.",
+      },
+      {
+        title: "Who has access",
+        body: "Only the building's sales and management team can see your requests. Our technical providers (site hosting, email delivery and Google's analytics tools) process some data on our behalf and may store it outside Quebec, with adequate safeguards.",
+      },
+      {
+        title: "Cookies",
+        body: "The site uses Google Tag Manager and analytics tools that place cookies in your browser. You can refuse or delete them at any time in your browser settings: the site will keep working.",
+      },
+      {
+        title: "Retention",
+        body: "We keep your information as long as needed to handle your request and follow up on the sale of the units, then destroy it securely.",
+      },
+      {
+        title: "Your rights",
+        body: "You can ask to see your personal information, have it corrected or deleted, and withdraw your consent at any time. Write to us at the address below: we reply within 30 days.",
+      },
+    ],
+    contactTitle: "Person in charge of the protection of personal information",
+    contactBody: "For any question about this policy or to exercise your rights, contact us:",
+    back: "Back to the home page",
   },
   mobileBar: { call: "Call", cta: "Get pricing" },
   units: { sqft: "sq ft", ft: "ft" },

@@ -73,7 +73,7 @@ export default function Gallery({
               >
                 <Picture
                   image={photo}
-                  alt=""
+                  alt={slides[i].alt}
                   sizes={i === 0 ? "(min-width: 640px) 50vw, 100vw" : "(min-width: 640px) 25vw, 50vw"}
                   className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.035]"
                 />

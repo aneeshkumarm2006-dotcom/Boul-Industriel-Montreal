@@ -2,7 +2,7 @@ import type { Dictionary } from "@/content/fr";
 import { project } from "@/content/project";
 import Logo from "./Logo";
 
-export default function Footer({ t }: { t: Dictionary }) {
+export default function Footer({ t, lang }: { t: Dictionary; lang: string }) {
   return (
     <footer className="on-dark bg-ink pb-28 pt-14 text-white/65 md:pb-14">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 md:grid-cols-12 lg:px-8">
@@ -20,6 +20,10 @@ export default function Footer({ t }: { t: Dictionary }) {
             <span>
               © {new Date().getFullYear()} {project.company}. {t.footer.rights}
             </span>
+            <span aria-hidden>·</span>
+            <a href={`/${lang}/privacy/`} className="underline underline-offset-2 hover:text-white">
+              {t.privacy.link}
+            </a>
             <span aria-hidden>·</span>
             <span>{t.footer.credit}</span>
           </p>
